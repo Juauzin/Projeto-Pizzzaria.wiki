@@ -17,3 +17,10 @@
 5. Git e GitHub
 
 ![image](https://github.com/user-attachments/assets/4c26c8c5-b3b8-466c-918c-2da7fd958337)
+
+5. NGROK
+   "O ngrok oferece entrada instantânea para seus aplicativos em qualquer nuvem, rede privada ou dispositivos com autenticação, balanceamento de carga, 
+   gateway de API e outros controles críticos."
+
+![image](https://github.com/user-attachments/assets/11ce2a8d-f64f-4984-87fc-b5c243d98ce9)
+
